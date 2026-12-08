@@ -1,0 +1,1 @@
+# polinom-carpimi-cpp-python
