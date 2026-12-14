@@ -2,7 +2,8 @@
 #   make          -> build/polymul (ölçüm programı)
 #   make test     -> testleri derler ve çalıştırır
 #   make clean
-CXX      ?= clang++
+# CXX: make varsayilani olan sistem derleyicisi `c++` kullanilir
+# (macOS: Apple clang, Linux: genelde g++). Baska derleyici icin: make CXX=g++-14
 CXXFLAGS ?= -std=c++17 -O2 -Wall -Wextra -pedantic
 
 LIB_SRC  = Polynomial.cpp NaiveMultiplier.cpp FFTMultiplier.cpp
