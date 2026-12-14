@@ -1,0 +1,10 @@
+tarih: 2026-12-15 02:23
+isletim_sistemi: macOS-27.0.1-arm64-arm-64bit-Mach-O
+mimari: arm64
+python: CPython 3.14.7
+cpp_derleyici: Apple clang version 21.0.0 (clang-2100.4.1.1)
+derleme_bayraklari: -std=c++17 -O2 -Wall -Wextra -pedantic
+islemci: Apple M1
+cekirdek_sayisi: 8
+ram: 16 GB
+macos: 27.0.1 (26A434)

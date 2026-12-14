@@ -1,0 +1,8 @@
+hedef,tekrar,sure_s
+"cpp (make, -O2)",1,1.50202
+"cpp (make, -O2)",2,1.46448
+"cpp (make, -O2)",3,1.46893
+cpp ikili dosya boyutu (KB),-,41.2578
+python (py_compile),1,0.00289188
+python (py_compile),2,0.00227404
+python (py_compile),3,0.00226683
