@@ -7,10 +7,10 @@ Bu çalışmada klasik ve FFT tabanlı polinom çarpımı, C++ ve Python dilleri
 
 **Rapor:** [`rapor/taslaklar/MTM4661_Polinom_Carpimi_Guncel_Rapor.docx`](rapor/taslaklar/MTM4661_Polinom_Carpimi_Guncel_Rapor.docx)
 
-## Grup
+## Grup üyeleri ve görev dağılımı
 | Üye | Sorumluluk |
 |---|---|
-| Hatice Karakuş | C++ gerçeklemesi (`cpp/`): sınıflar, testler ve Makefile |
+| Hatice Karakuş | C++ gerçeklemesi (`cpp/`): Polynomial, Multiplier, NaiveMultiplier, FFTMultiplier, PolynomialGenerator sınıfları, testler ve Makefile |
 | Bahar Ökmen | Python gerçeklemesi (`python/`): aynı sınıf yapısı ve unittest testleri |
 | Hakan Karanlık | Ölçüm deneyi (`benchmark/`, `sonuclar/`): ölçüm, doğrulama ve grafik betikleri, ölçümlerin yapılması |
 | Rana Girgin | Rapor: bölümlerin yazımı, literatür taraması, tablo ve şekillerin hazırlanması |
