@@ -1,0 +1,28 @@
+== 1) Katsayi karsilastirmasi (derece 100000, seed 42) ==
+   (Python klasik 468 s surdu)
+   C++ klasik     katsayi sayisi  200001  ->  C++ klasik ile BIREBIR AYNI
+   C++ FFT        katsayi sayisi  200001  ->  C++ klasik ile BIREBIR AYNI
+   Python FFT     katsayi sayisi  200001  ->  C++ klasik ile BIREBIR AYNI
+   Python klasik  katsayi sayisi  200001  ->  C++ klasik ile BIREBIR AYNI
+   En buyuk |katsayi|: 37718
+
+== 2) FFT kayan nokta hatasi (Python FFT, ayni algoritma C++'ta da var) ==
+   En buyuk yuvarlama hatasi |x - round(x)| : 1.455e-11  (0,5'e ulassaydi sonuc yanlis olurdu; pay ~3.4e+10 kat)
+   En buyuk sanal kisim (ideal: 0)        : 3.663e-11
+   Dolgu bolgesindeki en buyuk deger (0)  : 1.273e-11
+
+== 3) Olculen artis oranlari ve teorik beklenti ==
+   FFT boylari (N): 100 -> 256, 1000 -> 2048, 10000 -> 32768, 100000 -> 262144
+                            100->1000     1000->10000   10000->100000
+   teorik n^2                   98.2x           99.8x          100.0x
+   cpp klasik                   83.0x           82.8x          100.3x
+   python klasik                94.0x           96.3x          103.4x
+   teorik N log N               11.0x           21.8x            9.6x
+   cpp FFT                       6.7x           20.6x            9.8x
+   python FFT                   10.7x           20.4x            9.9x
+
+== 4) Klasik / FFT kesisme noktasi (log-log ara degerleme) ==
+   cpp    : FFT yaklasik derece 264 civarinda klasikten hizli hale geliyor
+   python : FFT yaklasik derece 121 civarinda klasikten hizli hale geliyor
+
+SONUC: tum katsayilar birebir ayni.
